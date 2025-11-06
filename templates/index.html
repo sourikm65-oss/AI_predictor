@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Product Category Predictor</title>
+  <style>
+    body {
+      background: linear-gradient(to right, #4facfe, #00f2fe);
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 100px;
+      color: #333;
+    }
+    .box {
+      background-color: white;
+      display: inline-block;
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0px 0px 15px rgba(0,0,0,0.3);
+    }
+    input {
+      padding: 10px;
+      width: 300px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    button {
+      padding: 10px 20px;
+      background-color: #007BFF;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #0056b3;
+    }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h1>Product Category Predictor</h1>
+    <form method="POST">
+      <input type="text" name="product_name" placeholder="e.g. iPhone 14, Leather Wallet" required>
+      <button type="submit">Predict</button>
+    </form>
+    {% if category %}
+      <h3>Category: {{ category }}</h3>
+    {% endif %}
+  </div>
+</body>
+</html>
